@@ -7,12 +7,15 @@ Chat Gpt Assistance
 """
 # Import required libraries
 import random
+import math
 
 def generate_and_calculate():
     """
     Generates 5 random integers between 1 and 100,
     calculates their square roots, and prints results.
     Includes error handling to prevent crashes.
+    """
+    
     try:
         # Loop 5 times to generate numbers
         for _ in range(5):
